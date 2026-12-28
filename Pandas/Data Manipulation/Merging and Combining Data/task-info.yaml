@@ -1,0 +1,56 @@
+type: edu
+files:
+  - name: task.py
+    visible: true
+    placeholders:
+      - offset: 702
+        length: 36
+        placeholder_text: "# YOUR CODE"
+        initial_state:
+          length: 11
+          offset: 702
+        initialized_from_dependency: false
+        encrypted_possible_answer: syGKbP4yMI5/+yNpJzHH9YUxoLmRL7fBnWwYeLGlhktwWauudKC4ftnANzPiQ8Zr
+        selected: true
+        status: Solved
+      - offset: 792
+        length: 50
+        placeholder_text: "# YOUR CODE"
+        initial_state:
+          length: 11
+          offset: 767
+        initialized_from_dependency: false
+        encrypted_possible_answer: IdiNQtkHFX3fbkjEaJtpMSl1eJxTBDcs1JVOsh6YGFSQz0NKFAI5BQUDF7g+tx2x
+        selected: true
+        status: Solved
+      - offset: 880
+        length: 32
+        placeholder_text: "# YOUR CODE"
+        initial_state:
+          length: 11
+          offset: 816
+        initialized_from_dependency: false
+        encrypted_possible_answer: rKAV4BzrdG8OZVujDOlVagaSwz0XKlLFySdve1sDPRZRM3j96TkHSun18TiQJKdQ
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: tests/test_task.py
+    visible: false
+    learner_created: false
+  - name: __init__.py
+    visible: false
+    learner_created: false
+  - name: tests/__init__.py
+    visible: false
+    learner_created: false
+  - name: licenses.csv
+    visible: true
+    learner_created: false
+  - name: import_stats.csv
+    visible: true
+    learner_created: false
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Wed, 16 Dec 2026 19:24:25 UTC"
+record: -1

@@ -1,0 +1,30 @@
+type: edu
+files:
+  - name: task.py
+    visible: true
+    placeholders:
+      - offset: 426
+        length: 64
+        placeholder_text: "# TODO"
+        initial_state:
+          length: 6
+          offset: 426
+        initialized_from_dependency: false
+        encrypted_possible_answer: XjDA3SARBBPt+iWhV5eLqXBMbbvVqqsSTjQkxFRne3mG35F4jdz9qI1J6us362/BbW25SqtwEkt9Wrsg10f/SQ==
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: tests/test_task.py
+    visible: false
+    learner_created: false
+  - name: __init__.py
+    visible: false
+    learner_created: false
+  - name: tests/__init__.py
+    visible: false
+    learner_created: false
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Wed, 16 Dec 2026 11:16:21 UTC"
+record: -1

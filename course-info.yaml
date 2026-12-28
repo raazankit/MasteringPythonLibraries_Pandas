@@ -1,0 +1,19 @@
+type: marketplace
+title: Mastering Python Libraries – Pandas
+language: English
+summary: "Think in tables, not loops. Learn Pandas—the library used by analysts, scientists,\
+  \ and engineers to clean, reshape, and analyze real-world data in Python."
+programming_language: Python
+programming_language_version: 3.12
+environment: unittest
+content:
+  - Pandas
+  - Projects
+additional_files:
+  - name: requirements.txt
+mode: Study
+vendor:
+  name: JetBrains s.r.o.
+  url: https://plugins.jetbrains.com/vendor/JetBrains
+feedback_link: https://plugins.jetbrains.com/plugin/22686-mastering-python-libraries--pandas/reviews
+yaml_version: 6

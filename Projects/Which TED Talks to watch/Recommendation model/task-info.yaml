@@ -1,0 +1,50 @@
+type: edu
+files:
+  - name: task.py
+    visible: true
+    placeholders:
+      - offset: 606
+        length: 54
+        placeholder_text: "# YOUR CODE, compute cosine_similarities"
+        initial_state:
+          length: 40
+          offset: 606
+        initialized_from_dependency: false
+        encrypted_possible_answer: 2b38wN3l0nv//lQIJucj83ZaBJLtIzdzkBK0T9I1hFVUSDnoIh5M4c5VOtd3Lgm1
+        selected: true
+        status: Solved
+      - offset: 1082
+        length: 15
+        placeholder_text: "# YOUR CODE"
+        initial_state:
+          length: 11
+          offset: 1101
+        initialized_from_dependency: false
+        encrypted_possible_answer: 4bfNVa1whvQvL/j5GlSSWFr8lZEwuBuvPu8/wt6qe+c=
+        selected: false
+        status: Solved
+      - offset: 1133
+        length: 11
+        placeholder_text: "# YOUR CODE"
+        initial_state:
+          length: 11
+          offset: 1148
+        initialized_from_dependency: false
+        encrypted_possible_answer: gRduDUQpYUyKrg+MkuqwdTt7w3V0kIjEe+e775ZKBZXfX7Z8sldgpgdL5rC9VyqP
+        selected: false
+        status: Solved
+    learner_created: false
+  - name: tests/test_task.py
+    visible: false
+    learner_created: false
+  - name: __init__.py
+    visible: false
+    learner_created: false
+  - name: tests/__init__.py
+    visible: false
+    learner_created: false
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Thu, 17 Dec 2026 10:04:15 UTC"
+record: -1

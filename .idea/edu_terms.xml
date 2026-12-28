@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="TermsProjectSettings">
+    <currentTermsLanguage>en</currentTermsLanguage>
+    <terms>
+      <map>
+        <entry key="en">
+          <value>
+            <map>
+              <entry key="124438592">
+                <value>
+                  <list>
+                    <Term value="concat()" definition="In pandas, concat() is used to concatenate DataFrames along a particular axis, either rows or columns." />
+                    <Term value="merge()" definition="In pandas, merge() is used to merge DataFrames based on a common column or an index, similar to a SQL join operation." />
+                    <Term value="join()" definition="In pandas, join() is used to join DataFrames on their index values, supporting different join types like inner, outer, left, and right." />
+                    <Term value="combine()" definition="In pandas, combine() is used to combine two DataFrames element-wise by applying a custom function to each pair of elements." />
+                    <Term value="pd.DataFrame.isin()" definition="In pandas, isin() is used to filter DataFrame rows based on whether their values match a specified list or condition." />
+                    <Term value="pd.DataFrame.value_counts()" definition="In pandas, value_counts() is used to count the unique values in a DataFrame column, returning their counts in descending order." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="128949321">
+                <value>
+                  <list>
+                    <Term value="hist()" definition="The hist() method in Pandas is used to create a histogram of the DataFrame's columns." />
+                    <Term value="boxplot()" definition="The boxplot() method in Pandas is used to create boxplots for numerical columns in a DataFrame, optionally grouped by categories or filtered by specific numeric columns." />
+                    <Term value="plot()" definition="The plot() method in Pandas provides various plotting functions, allowing for line plots, bar plots, scatter plots, histograms, box plots, and more to be created directly from a DataFrame or Series." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="201544042">
+                <value>
+                  <list>
+                    <Term value="describe()" definition="The describe() function in pandas provides a comprehensive summary of numerical and categorical data, calculating statistics such as count, mean, standard deviation, minimum, maximum, quartiles, and more." />
+                    <Term value="info()" definition="The info() function in pandas returns the description of every column in a DataFrame, including its type, non-null counts, and memory usage." />
+                    <Term value="value_counts()" definition="The value_counts() function in pandas returns the counts of unique rows or unique values in a specified row of the DataFrame." />
+                    <Term value="shape" definition="The shape attribute in pandas returns the number of rows and columns in a DataFrame." />
+                    <Term value="var()" definition="The var() function in pandas computes the variance over the specified axis, normalizing by N-1 to produce unbiased estimates of the variance." />
+                    <Term value="cov()" definition="The cov() function in pandas computes the covariance table for each pair of columns, normalizing by N-1." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="296814356">
+                <value>
+                  <list>
+                    <Term value="query" definition="A flexible method to perform complex filtering in a DataFrame by using expressions with comparison operators, string methods, functions, and logical operators." />
+                    <Term value="Query" definition="A flexible method to perform complex filtering in a DataFrame by using expressions with comparison operators, string methods, functions, and logical operators." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="318454210">
+                <value>
+                  <list>
+                    <Term value="content-based recommendation system" definition="A system that uses the content of items to recommend other similar items. It computes similarities and ranks items based on these similarities." />
+                    <Term value="TF-IDF" definition="A statistical method to transform text into numerical values, highlighting words that are frequent in a document but less frequent across other documents." />
+                    <Term value="TfidfVectorizer" definition="A tool in sklearn that converts a collection of raw documents into a matrix of TF-IDF features." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="444144874">
+                <value>
+                  <list>
+                    <Term value="Series" definition="In pandas, a Series is a one-dimensional labeled array capable of holding data of any type such as integers, strings, floating-point numbers, etc." />
+                    <Term value="series" definition="In pandas, a Series is a one-dimensional labeled array capable of holding data of any type such as integers, strings, floating-point numbers, etc." />
+                    <Term value="pandas.Series()" definition="The pandas.Series() constructor is used to create a Series from various sources including lists, numpy arrays, iterable objects, scalar values, or Python dictionaries." />
+                    <Term value="dtype" definition="In pandas, dtype refers to the data type of the elements in a Series or DataFrame." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="497714399">
+                <value>
+                  <list>
+                    <Term value="pandas.read_csv" definition="A method provided by Pandas to load a CSV file into a DataFrame, optionally allowing iteration or breaking the file into chunks." />
+                    <Term value="os.PathLike" definition="Pandas accepts any `os.PathLike` object as a valid path object to read files." />
+                    <Term value="Amazon S3" definition="A cloud storage service from which data can be directly read into a Pandas DataFrame using the boto3 library and appropriate credentials." />
+                    <Term value="StringIO" definition="A method in Python used to create file-like objects for storing strings in memory, often used when working with in-memory data for Pandas." />
+                    <Term value="compression='gzip'" definition="An argument used with pandas.read_csv to enable reading of gzipped CSV files." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="498909471">
+                <value>
+                  <list>
+                    <Term value="import pandas as pd" definition="This statement imports the Pandas library in Python and assigns it the alias 'pd' for better readability and code convention." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="571455200">
+                <value>
+                  <list>
+                    <Term value="cosine similarity" definition="Cosine similarity is a measure that computes the cosine of the angle between two vectors. The closer the cosine similarity is to 1, the more similar the items are." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="732542479">
+                <value>
+                  <list>
+                    <Term value="Large Language Model (LLM)" definition="An artificial intelligence model trained on a significant amount of text data, capable of generating highly diverse and human-like responses." />
+                    <Term value="GPT-3" definition="A large language model developed by OpenAI, with 175 billion training parameters capable of tasks such as translation, question-answering, and generating creative content." />
+                    <Term value="transformer-based models" definition="Models that use the transformer architecture to achieve state-of-the-art performance in various natural language processing tasks." />
+                    <Term value="parameters" definition="The number of adjustable elements in a model, which determine its size and capability." />
+                    <Term value="parameter" definition="The number of adjustable elements in a model, which determine its size and capability." />
+                    <Term value="Parameters" definition="The number of adjustable elements in a model, which determine its size and capability." />
+                    <Term value="Training tokens" definition="The number of text units (words or subwords) used during the training of a model." />
+                    <Term value="FLOPs" definition="Floating Point Operations; a metric used to measure computational cost in machine learning models." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="738069543">
+                <value>
+                  <list>
+                    <Term value="pandas DataFrame" definition="A pandas DataFrame is a 2-dimensional labeled data structure with columns of potentially different types. It is similar to a spreadsheet or SQL table." />
+                    <Term value="exception handling" definition="Exception handling is a programming concept that involves writing code to deal with unexpected errors or exceptions during program execution." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="818847837">
+                <value>
+                  <list>
+                    <Term value="pd.melt()" definition="The pd.melt() method in pandas is used to transform a DataFrame from wide format to long format by reorganizing columns into rows." />
+                    <Term value="pd.pivot()" definition="The pd.pivot() method in pandas is used to transform a DataFrame from long format to wide format by reorganizing rows into columns." />
+                    <Term value="pd.pivot_table()" definition="The pd.pivot_table() method in pandas is used to create a pivot table that includes aggregation (e.g., sum, mean) for numeric data." />
+                    <Term value="pd.crosstab()" definition="The pd.crosstab() method in pandas computes a cross-tabulation of two or more factors, allowing for optional aggregation over a values array." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="941736855">
+                <value>
+                  <list>
+                    <Term value="DataFrame.duplicated()" definition="In pandas, the DataFrame.duplicated() method returns a boolean Series indicating whether each row is a duplicate." />
+                    <Term value="DataFrame.drop_duplicates()" definition="The DataFrame.drop_duplicates() method in pandas returns a DataFrame after removing duplicate rows based on the specified conditions." />
+                    <Term value="missing values" definition="Missing values refer to data that is absent in some fields or records, often handled by dropping, filling with default values, or using prediction techniques." />
+                    <Term value="Missing values" definition="Missing values refer to data that is absent in some fields or records, often handled by dropping, filling with default values, or using prediction techniques." />
+                    <Term value="Inconsistencies in data" definition="Inconsistencies refer to discrepancies in data values, formats, or representations, typically addressed through cleaning and preprocessing such as standardization." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1060154845">
+                <value>
+                  <list>
+                    <Term value="Styler" definition="The Styler class in pandas is used to apply styles and display customizations to a DataFrame for presentation purposes." />
+                    <Term value="styler" definition="The Styler class in pandas is used to apply styles and display customizations to a DataFrame for presentation purposes." />
+                    <Term value="DataFrame.style" definition="DataFrame.style returns a Styler object, allowing style and display customizations. It contains a _repr_html_ method for rendering in Jupyter Notebook." />
+                    <Term value="Jinja" definition="Jinja is a Python template engine used to create HTML files with dynamic content, often in combination with pandas for formatted HTML reports." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1124258090">
+                <value>
+                  <list>
+                    <Term value="Kaggle API" definition="The Kaggle API is used to programmatically interact with Kaggle for downloading datasets and managing Kaggle resources." />
+                    <Term value="kaggle.json" definition="kaggle.json is a file containing your Kaggle API credentials, including username and API key, required to authenticate and use the Kaggle API." />
+                    <Term value="pip install kaggle" definition="'pip install kaggle' is a command used to install the Kaggle Python package, which facilitates interaction with Kaggle's platform." />
+                    <Term value=".gitignore" definition="The .gitignore file is used in Git to specify intentionally untracked files, such as sensitive files like kaggle.json, to prevent them from being committed to a repository." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1286560180">
+                <value>
+                  <list>
+                    <Term value="DataFrame" definition="A DataFrame in pandas is a two-dimensional labeled tabular structure that is potentially heterogeneous and size-mutable, similar to a spreadsheet or SQL table." />
+                    <Term value="namedtuple" definition="In Python, namedtuple is a tuple subclass that allows for named fields, and the field names of the first namedtuple in a list determine the columns of the DataFrame." />
+                    <Term value="dataclass" definition="In Python, a dataclass is a special class introduced in PEP557 that can be passed into the DataFrame constructor as a list to produce rows of data." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1472719865">
+                <value>
+                  <list>
+                    <Term value="sort_values()" definition="The `sort_values()` method in pandas is used to sort values in a DataFrame based on specified index or columns. It has parameters like 'by' to specify columns, 'ascending' for order, and supports sorting by multiple columns." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1523717521">
+                <value>
+                  <list>
+                    <Term value="Pandas" definition="Pandas is a Python package designed for easy and intuitive manipulation of 'relational' or 'labeled' data." />
+                    <Term value="NumPy" definition="NumPy is a fast and powerful library for basic operations with data in Python." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1640806381">
+                <value>
+                  <list>
+                    <Term value="boolean masks" definition="A boolean mask is used to indicate which rows in a DataFrame satisfy certain conditions using conditional statements." />
+                    <Term value="logical operators" definition="Logical operators such as `and`, `or`, and `not` are used to combine multiple conditions in filtering operations." />
+                    <Term value="String Methods" definition="String methods such as `startswith`, `contains`, and `endswith` help filter rows based on string patterns or conditions." />
+                    <Term value="string methods" definition="String methods such as `startswith`, `contains`, and `endswith` help filter rows based on string patterns or conditions." />
+                    <Term value="str.contains()" definition="The `str.contains()` method filters rows where a string column contains a specific substring, optionally case-insensitive." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1924707705">
+                <value>
+                  <list>
+                    <Term value="MultiIndex" definition="An advanced indexing method in pandas that allows you to store and manipulate data with an arbitrary number of dimensions in lower-dimensional data structures like Series and DataFrames. It can be created using methods such as `pd.MultiIndex.from_arrays()`, `pd.MultiIndex.from_tuples()`, or `pd.MultiIndex.from_product()`." />
+                    <Term value="multiindex" definition="An advanced indexing method in pandas that allows you to store and manipulate data with an arbitrary number of dimensions in lower-dimensional data structures like Series and DataFrames. It can be created using methods such as `pd.MultiIndex.from_arrays()`, `pd.MultiIndex.from_tuples()`, or `pd.MultiIndex.from_product()`." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="2041248656">
+                <value>
+                  <list>
+                    <Term value="Series" definition="A Series is a one-dimensional labeled array in pandas that is homogenous and size-immutable. It can hold any data type such as integers, strings, floating point numbers, etc., and uses an index for axis labels." />
+                    <Term value="numpy.ndarray" definition="A numpy.ndarray is a 1D array-like object used as one of the possible data sources for creating a pandas Series." />
+                    <Term value="Series.to_numpy()" definition="Series.to_numpy() is a method to convert a pandas Series into a numpy.ndarray." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="2139748772">
+                <value>
+                  <list>
+                    <Term value="groupby()" definition="In data processing, groupby() is used to compute statistics for specific groups within the data. It creates a lazy object for dividing data into distinct groups and applies aggregate or custom functions like sum(), count(), or transform()." />
+                    <Term value="apply()" definition="apply() is used to pass data through a custom Python function that takes a group (a Series object) and produces a single value for the group." />
+                    <Term value="transform()" definition="transform() is used to pass data through a custom Python function that produces a Series of the same size as the input group." />
+                  </list>
+                </value>
+              </entry>
+            </map>
+          </value>
+        </entry>
+      </map>
+    </terms>
+    <termsVersions>
+      <map>
+        <entry key="en" value="151" />
+      </map>
+    </termsVersions>
+  </component>
+</project>

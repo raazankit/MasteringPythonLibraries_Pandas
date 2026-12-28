@@ -1,0 +1,30 @@
+type: edu
+files:
+  - name: task.py
+    visible: true
+    placeholders:
+      - offset: 433
+        length: 83
+        placeholder_text: "# YOUR CODE"
+        initial_state:
+          length: 11
+          offset: 375
+        initialized_from_dependency: false
+        encrypted_possible_answer: dqG9NBA8oR/IqkDK0sYnuzoq0a18hoGI4/kcssbSFXEvcBbMdOTnbRjXIlLV1OdmkNlIvYraIBx16eypflcdke1lTHpG3wkzq8vAHsCRc3ecyr/yIu2II2eEdU3SZHpsD1jqYuEwlHQ+fZLKxiSJwA==
+        selected: false
+        status: Solved
+    learner_created: false
+  - name: tests/test_task.py
+    visible: false
+    learner_created: false
+  - name: __init__.py
+    visible: false
+    learner_created: false
+  - name: tests/__init__.py
+    visible: false
+    learner_created: false
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Thu, 17 Dec 2026 09:52:40 UTC"
+record: -1
